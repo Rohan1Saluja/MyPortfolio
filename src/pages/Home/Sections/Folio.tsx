@@ -4,6 +4,7 @@ import Container from "../Components/Layout/Container";
 import SectionHeader from "../Components/Layout/SectionHeader";
 import TypewriterText from "../Components/Layout/TypewriterText";
 import { projects } from "../utils";
+import XumanFeature from "../Components/XumanFeature";
 
 const Folio: React.FC = () => {
   const flagshipProjects = projects.slice(0, 3);
@@ -16,8 +17,10 @@ const Folio: React.FC = () => {
           index="01"
           eyebrow="Selected work"
           title="Products that show the range of the engineering."
-          description="Independent product work, client delivery, and production systems—presented by ownership and engineering scope rather than a wall of equal cards."
+          description="Current product engineering, independent products, client delivery, and production systems—presented by ownership and engineering scope rather than a wall of equal cards."
         />
+
+        <XumanFeature />
 
         <div className="mt-16 border-t border-border lg:mt-20">
           {flagshipProjects.map((project, index) => {

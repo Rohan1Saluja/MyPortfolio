@@ -3,6 +3,7 @@ import { Instagram, LinkedIn, X } from "../../../assets/icons";
 import Container from "../Components/Layout/Container";
 import SectionHeader from "../Components/Layout/SectionHeader";
 import TypewriterText from "../Components/Layout/TypewriterText";
+import { xuman } from "../utils";
 
 const About: React.FC = () => {
   return (
@@ -65,6 +66,22 @@ const About: React.FC = () => {
             </p>
 
             <div className="mt-8 space-y-6 text-base leading-8 text-ink-secondary sm:text-lg">
+              <p>
+                I&apos;m currently a Fullstack Engineer at {xuman.company},
+                working primarily on the Xuman App. My focus is on improving
+                application performance and designing solutions that can scale
+                as the product evolves. You can{" "}
+                <a
+                  href={xuman.profileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border-b border-primary/50 text-primary transition-colors hover:text-ink"
+                >
+                  connect with me on Xuman
+                </a>{" "}
+                and follow my journey there.
+              </p>
+
               <p>
                 Over the last few years, I&apos;ve worked in startup
                 environments where building a product often meant moving

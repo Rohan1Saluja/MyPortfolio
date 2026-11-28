@@ -1,7 +1,8 @@
 import { motion } from "framer-motion";
-import { FiArrowRight } from "react-icons/fi";
+import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
 import Container from "../Components/Layout/Container";
 import TypewriterText from "../Components/Layout/TypewriterText";
+import { xuman } from "../utils";
 
 const Banner: React.FC = () => {
   const handleScroll = () => {
@@ -80,6 +81,16 @@ const Banner: React.FC = () => {
               >
                 GitHub ↗
               </a>
+
+              <a
+                href={xuman.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-2 border border-primary/35 bg-primary/5 px-3 py-2 text-sm font-medium text-primary transition-colors hover:border-primary hover:bg-primary/10"
+              >
+                Connect on Xuman
+                <FiArrowUpRight aria-hidden="true" className="shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>
             </motion.div>
           </div>
 
@@ -93,9 +104,20 @@ const Banner: React.FC = () => {
               <p className="eyebrow min-h-[0.8rem] text-ink-muted">
                 <TypewriterText text="Current focus" delayMs={520} speedMs={55} />
               </p>
+              <a
+                href="#xuman"
+                className="group mt-3 inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-ink transition-colors hover:text-primary"
+              >
+                {xuman.role} at {xuman.company}
+                <FiArrowRight aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" />
+              </a>
+              <p className="mt-2 text-xs text-ink-muted">{xuman.period}</p>
               <p className="mt-3 text-sm leading-6 text-ink-secondary">
-                Building Calyrn, an independent market research product, while
-                continuing to work across production software and systems.
+                Engineering the Xuman App with a focus on performance
+                optimization and scalable fullstack solutions.
+              </p>
+              <p className="mt-3 text-sm leading-6 text-ink-secondary">
+                Independently building Calyrn, a market research product.
               </p>
             </div>
 

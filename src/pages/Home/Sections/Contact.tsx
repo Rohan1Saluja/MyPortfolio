@@ -8,6 +8,7 @@ import CustomButton from "../../../components/UI/CustomButton";
 import CustomTextField from "../../../components/UI/CustomTextField";
 import Container from "../Components/Layout/Container";
 import TypewriterText from "../Components/Layout/TypewriterText";
+import { xuman } from "../utils";
 
 const Contact: React.FC = () => {
   const [loading, setLoading] = React.useState(false);
@@ -68,6 +69,24 @@ const Contact: React.FC = () => {
               rohansaluja1101@gmail.com
               <FiArrowUpRight className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
+
+            <div className="ambient-panel mt-7 border border-border/80 p-5 sm:p-6">
+              <p className="eyebrow text-primary">Find me on Xuman</p>
+              <p className="mt-3 text-sm leading-6 text-ink-secondary">
+                Connect with me on the product I&apos;m helping build, and
+                follow my journey in fullstack and performance engineering.
+              </p>
+              <a
+                href={xuman.profileUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group mt-4 inline-flex flex-wrap items-center gap-2 text-sm font-medium text-ink transition-colors hover:text-primary"
+              >
+                Connect on Xuman
+                <FiArrowUpRight aria-hidden="true" className="shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </a>
+              <p className="mt-2 break-all text-xs text-ink-muted">xuman.ai/rohan1saluja</p>
+            </div>
           </div>
 
           <form
