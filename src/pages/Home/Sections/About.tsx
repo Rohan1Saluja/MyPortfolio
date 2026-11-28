@@ -62,7 +62,7 @@ const About: React.FC = () => {
           <div className="max-w-3xl">
             <p className="text-2xl font-medium leading-[1.45] tracking-[-0.025em] text-ink sm:text-3xl">
               I&apos;m Rohan, a software engineer who enjoys working across
-              product, frontend, backend, mobile, and infrastructure.
+              product, frontend, backend, and mobile engineering.
             </p>
 
             <div className="mt-8 space-y-6 text-base leading-8 text-ink-secondary sm:text-lg">

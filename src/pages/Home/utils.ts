@@ -61,7 +61,7 @@ export const capabilities = [
     ],
   },
   {
-    category: "Scale & Infrastructure",
+    category: "Performance & Scale",
     description:
       "Improving system performance, traffic handling, and infrastructure as products scale.",
     items: [

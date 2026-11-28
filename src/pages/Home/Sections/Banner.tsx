@@ -44,7 +44,7 @@ const Banner: React.FC = () => {
               transition={{ duration: 0.7, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
               className="display-title max-w-5xl text-balance text-ink"
             >
-              Software engineering from interface to infrastructure.
+              Building products that perform and scale.
             </motion.h1>
 
             <motion.p
@@ -54,7 +54,7 @@ const Banner: React.FC = () => {
               className="body-large mt-8 max-w-2xl text-ink-secondary"
             >
               I&apos;m Rohan Saluja. I build and operate products across web,
-              mobile, backend, infrastructure, and product architecture—from an
+              mobile, backend, and product architecture—from an
               early idea through production scale.
             </motion.p>
 
@@ -131,7 +131,7 @@ const Banner: React.FC = () => {
               </p>
               <p className="mt-3 text-sm leading-6 text-ink-secondary">
                 Commerce, logistics, AI, healthcare, enterprise SaaS, media,
-                infrastructure, and developer-facing systems.
+                and developer-facing systems.
               </p>
             </div>
           </motion.aside>
