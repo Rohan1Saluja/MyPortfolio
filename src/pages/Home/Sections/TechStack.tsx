@@ -15,7 +15,7 @@ const TechStack: React.FC = () => {
           index="03"
           eyebrow="Engineering capabilities"
           title="Depth where the product needs it."
-          description="The work moves across interfaces, backend systems, architecture, infrastructure, and applied AI. The emphasis is on choosing the right layer to solve the problem."
+          description="The work moves across interfaces, backend systems, product architecture, and applied AI. The emphasis is on choosing the right layer to solve the problem."
         />
 
         <div className="mt-16 divide-y divide-border border-y border-border lg:ml-[11rem]">
