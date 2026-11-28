@@ -20,7 +20,7 @@ const Freya = () => {
 
       <div className="p-8">
         <div className="flex justify-between items-center">
-          <h2 className="text-3xl font-bold">Freya — AI Chat + Plugins</h2>
+          <h2 className="text-3xl font-bold">Freya: AI Chat + Plugins</h2>
           <span className="text-xs bg-yellow-700 text-white px-3 py-1 rounded-full font-semibold">
             🚧 In Progress
           </span>

@@ -17,7 +17,7 @@ const Folio: React.FC = () => {
           index="01"
           eyebrow="Selected work"
           title="Products that show the range of the engineering."
-          description="Current product engineering, independent products, client delivery, and production systems—presented by ownership and engineering scope rather than a wall of equal cards."
+          description="Current product engineering, independent products, client delivery, and production systems, presented by ownership and engineering scope rather than a wall of equal cards."
         />
 
         <XumanFeature />
