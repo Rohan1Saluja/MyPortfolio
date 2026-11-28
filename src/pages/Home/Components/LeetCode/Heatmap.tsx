@@ -74,7 +74,7 @@ const LeetCodeHeatmap: React.FC<LeetCodeHeatmapProps> = ({
                 return (
                   <span
                     key={day.dateString}
-                    title={`${formatDate(day.date)} — ${day.count} ${
+                    title={`${formatDate(day.date)}: ${day.count} ${
                       day.count === 1 ? "submission" : "submissions"
                     }`}
                     className={`

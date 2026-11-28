@@ -54,7 +54,7 @@ const Banner: React.FC = () => {
               className="body-large mt-8 max-w-2xl text-ink-secondary"
             >
               I&apos;m Rohan Saluja. I build and operate products across web,
-              mobile, backend, and product architecture—from an
+              mobile, backend, and product architecture, from an
               early idea through production scale.
             </motion.p>
 
