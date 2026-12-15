@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
+import { FiArrowRight } from "react-icons/fi";
 import Container from "../Components/Layout/Container";
 import TypewriterText from "../Components/Layout/TypewriterText";
 import { xuman } from "../utils";
@@ -80,16 +80,6 @@ const Banner: React.FC = () => {
                 className="text-sm text-ink-secondary transition-colors hover:text-ink"
               >
                 GitHub ↗
-              </a>
-
-              <a
-                href={xuman.profileUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 border border-primary/35 bg-primary/5 px-3 py-2 text-sm font-medium text-primary transition-colors hover:border-primary hover:bg-primary/10"
-              >
-                Connect on Xuman
-                <FiArrowUpRight aria-hidden="true" className="shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
             </motion.div>
           </div>

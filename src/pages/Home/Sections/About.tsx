@@ -70,16 +70,7 @@ const About: React.FC = () => {
                 I&apos;m currently a Fullstack Engineer at {xuman.company},
                 working primarily on the Xuman App. My focus is on improving
                 application performance and designing solutions that can scale
-                as the product evolves. You can{" "}
-                <a
-                  href={xuman.profileUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="border-b border-primary/50 text-primary transition-colors hover:text-ink"
-                >
-                  connect with me on Xuman
-                </a>{" "}
-                and follow my journey there.
+                as the product evolves.
               </p>
 
               <p>

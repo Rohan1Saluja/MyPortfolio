@@ -3,7 +3,6 @@ export const xuman = {
   role: "Fullstack Engineer",
   period: "October 2026 – Present",
   product: "Xuman App",
-  profileUrl: "https://xuman.ai/rohan1saluja",
   productUrl: "https://xuman.ai/",
 } as const;
 
