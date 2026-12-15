@@ -52,15 +52,6 @@ const XumanFeature = () => {
             solutions that keep pace with an evolving product.
           </p>
 
-          <div className="mt-8 grid gap-5 border-t border-border pt-6 sm:grid-cols-2">
-            {focusAreas.map(({ title, description, Icon }) => (
-              <div key={title} className="min-w-0">
-                <Icon aria-hidden="true" className="mb-3 h-5 w-5 text-primary" />
-                <h4 className="text-sm font-medium text-ink">{title}</h4>
-                <p className="mt-2 text-sm leading-6 text-ink-secondary">{description}</p>
-              </div>
-            ))}
-          </div>
           <a
             href={xuman.productUrl}
             target="_blank"
@@ -72,32 +63,18 @@ const XumanFeature = () => {
           </a>
         </div>
 
-        <div className="flex min-w-0 flex-col justify-between gap-7 border-t border-border pt-7 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
-          <div>
-            <p className="eyebrow min-h-[0.8rem] text-primary">
-              <TypewriterText text="Beyond the portfolio" speedMs={42} />
-            </p>
-            <p className="mt-6 text-3xl font-medium leading-tight tracking-[-0.035em] text-ink sm:text-4xl">
-              Follow my journey on Xuman.
-            </p>
-            <p className="mt-4 text-sm leading-7 text-ink-secondary sm:text-base">
-              Connect with me where I&apos;m building. Let&apos;s talk product,
-              performance, scalable systems, and what comes next.
-            </p>
-          </div>
-
-          <div className="min-w-0 border border-border/80 bg-page/50 p-4 sm:p-5">
-            <p className="text-sm font-medium text-ink">Rohan Saluja</p>
-            <p className="mt-1 break-all text-xs text-ink-muted">@rohan1saluja</p>
-            <a
-              href={xuman.profileUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group mt-5 flex items-center justify-between gap-3 bg-primary px-4 py-3 text-sm font-medium text-page transition-opacity hover:opacity-90"
-            >
-              Connect on Xuman
-              <FiArrowUpRight aria-hidden="true" className="shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-            </a>
+        <div className="min-w-0 border-t border-border pt-7 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0">
+          <p className="eyebrow min-h-[0.8rem] text-primary">
+            <TypewriterText text="Engineering focus" speedMs={42} />
+          </p>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-1">
+            {focusAreas.map(({ title, description, Icon }) => (
+              <div key={title} className="min-w-0">
+                <Icon aria-hidden="true" className="mb-3 h-5 w-5 text-primary" />
+                <h4 className="text-sm font-medium text-ink">{title}</h4>
+                <p className="mt-2 text-sm leading-6 text-ink-secondary">{description}</p>
+              </div>
+            ))}
           </div>
         </div>
       </div>
