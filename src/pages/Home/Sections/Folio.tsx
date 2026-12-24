@@ -6,8 +6,8 @@ import TypewriterText from "../Components/Layout/TypewriterText";
 import { projects } from "../utils";
 
 const Folio: React.FC = () => {
-  const flagshipProjects = projects.slice(0, 3);
-  const supportingProjects = projects.slice(3);
+  const flagshipProjects = projects.slice(0, 2);
+  const supportingProjects = projects.slice(2);
 
   return (
     <section id="folio" className="section-space scroll-mt-20">
@@ -161,9 +161,9 @@ const Folio: React.FC = () => {
           <div className="mt-16 lg:mt-20">
             <div className="flex items-end justify-between gap-6 border-b border-border pb-5">
               <div>
-                <p className="eyebrow min-h-[0.8rem] text-primary"><TypewriterText text="Additional experience" speedMs={38} /></p>
+                <p className="eyebrow min-h-[0.8rem] text-primary"><TypewriterText text="Work experience" speedMs={38} /></p>
                 <h3 className="mt-3 text-2xl font-medium tracking-tight text-ink sm:text-3xl">
-                  Supporting production work.
+                  Professional engineering experience.
                 </h3>
               </div>
               <p className="hidden max-w-sm text-right text-sm leading-6 text-ink-muted md:block">
@@ -196,6 +196,15 @@ const Folio: React.FC = () => {
                     <p className="mt-4 max-w-2xl leading-7 text-ink-secondary">
                       {project.description}
                     </p>
+                    {project.metrics.length > 0 && (
+                      <div className="mt-4 flex flex-wrap gap-6">
+                        {project.metrics.map((metric) => (
+                          <p key={metric.label} className="text-sm text-ink-secondary">
+                            <span className="font-medium text-ink">{metric.value}</span> {metric.label}
+                          </p>
+                        ))}
+                      </div>
+                    )}
                   </div>
 
                   {project.liveUrl && (

@@ -143,7 +143,7 @@ export const projects = [
       { value: "75%", label: "MoM growth" },
     ],
     image: "/previews/stylezen-preview.png",
-    liveUrl: "https://link.stylezen.co",
+    liveUrl: null,
     caseStudyUrl: null,
   },
   {
