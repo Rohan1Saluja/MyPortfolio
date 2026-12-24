@@ -3,7 +3,6 @@ import { Instagram, LinkedIn, X } from "../../../assets/icons";
 import Container from "../Components/Layout/Container";
 import SectionHeader from "../Components/Layout/SectionHeader";
 import TypewriterText from "../Components/Layout/TypewriterText";
-import { xuman } from "../utils";
 
 const About: React.FC = () => {
   return (
@@ -67,10 +66,12 @@ const About: React.FC = () => {
 
             <div className="mt-8 space-y-6 text-base leading-8 text-ink-secondary sm:text-lg">
               <p>
-                I&apos;m currently a Fullstack Engineer at {xuman.company},
-                working primarily on the Xuman App. My focus is on improving
-                application performance and designing solutions that can scale
-                as the product evolves.
+                I&apos;m currently building Calyrn, an independent market
+                research product focused on keeping market signals and
+                investigation context connected across assets and time
+                horizons. Previously, I worked as a Fullstack Engineer at
+                XumanAI, focusing on application performance and scalable
+                solutions for the Xuman App.
               </p>
 
               <p>

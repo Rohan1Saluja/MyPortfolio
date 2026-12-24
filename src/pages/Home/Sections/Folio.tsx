@@ -4,7 +4,6 @@ import Container from "../Components/Layout/Container";
 import SectionHeader from "../Components/Layout/SectionHeader";
 import TypewriterText from "../Components/Layout/TypewriterText";
 import { projects } from "../utils";
-import XumanFeature from "../Components/XumanFeature";
 
 const Folio: React.FC = () => {
   const flagshipProjects = projects.slice(0, 3);
@@ -17,10 +16,8 @@ const Folio: React.FC = () => {
           index="01"
           eyebrow="Selected work"
           title="Products that show the range of the engineering."
-          description="Current product engineering, independent products, client delivery, and production systems, presented by ownership and engineering scope rather than a wall of equal cards."
+          description="Independent products, professional experience, client delivery, and production systems, presented by ownership and engineering scope rather than a wall of equal cards."
         />
-
-        <XumanFeature />
 
         <div className="mt-16 border-t border-border lg:mt-20">
           {flagshipProjects.map((project, index) => {
@@ -29,6 +26,7 @@ const Folio: React.FC = () => {
             return (
               <motion.article
                 key={project.id}
+                id={project.id}
                 initial={{ opacity: 0, y: 34 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.22 }}
@@ -37,7 +35,7 @@ const Folio: React.FC = () => {
                   delay: index * 0.05,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="grid gap-9 border-b border-border py-12 sm:py-16 lg:grid-cols-12 lg:gap-10 lg:py-20"
+                className="grid scroll-mt-24 gap-9 border-b border-border py-12 sm:py-16 lg:grid-cols-12 lg:gap-10 lg:py-20"
               >
                 <div
                   className={
@@ -46,6 +44,9 @@ const Folio: React.FC = () => {
                       : "lg:col-span-5"
                   }
                 >
+                  {project.id === "calyrn" && (
+                    <p className="eyebrow mb-5 text-primary">Current focus</p>
+                  )}
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-2 text-xs text-ink-muted">
                     <span className="tabular-nums">{project.index}</span>
                     <span aria-hidden="true">/</span>
@@ -175,11 +176,12 @@ const Folio: React.FC = () => {
               {supportingProjects.map((project) => (
                 <motion.article
                   key={project.id}
+                  id={project.id}
                   initial={{ opacity: 0, y: 18 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.45 }}
                   transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                  className="grid gap-6 py-8 md:grid-cols-[10rem_1fr_auto] md:items-start md:gap-10"
+                  className="grid scroll-mt-24 gap-6 py-8 md:grid-cols-[10rem_1fr_auto] md:items-start md:gap-10"
                 >
                   <div className="text-xs text-ink-muted">
                     <p>{project.period}</p>

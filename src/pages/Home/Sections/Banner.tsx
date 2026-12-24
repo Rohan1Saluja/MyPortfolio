@@ -2,7 +2,6 @@ import { motion } from "framer-motion";
 import { FiArrowRight } from "react-icons/fi";
 import Container from "../Components/Layout/Container";
 import TypewriterText from "../Components/Layout/TypewriterText";
-import { xuman } from "../utils";
 
 const Banner: React.FC = () => {
   const handleScroll = () => {
@@ -95,19 +94,23 @@ const Banner: React.FC = () => {
                 <TypewriterText text="Current focus" delayMs={520} speedMs={55} />
               </p>
               <a
-                href="#xuman"
-                className="group mt-3 inline-flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-medium text-ink transition-colors hover:text-primary"
+                href="#calyrn"
+                className="group mt-3 inline-flex flex-nowrap items-center gap-2 whitespace-nowrap text-base font-medium text-ink transition-colors hover:text-primary"
               >
-                {xuman.role} at {xuman.company}
+                <img
+                  src="/previews/calyrn-frosted.svg"
+                  alt=""
+                  width="44"
+                  height="44"
+                  className="h-11 w-11 shrink-0"
+                />
+                <span>Building Calyrn</span>
                 <FiArrowRight aria-hidden="true" className="shrink-0 transition-transform group-hover:translate-x-1" />
               </a>
-              <p className="mt-2 text-xs text-ink-muted">{xuman.period}</p>
+              <p className="mt-2 text-xs text-ink-muted">Independent product · 2026 - Present</p>
               <p className="mt-3 text-sm leading-6 text-ink-secondary">
-                Engineering the Xuman App with a focus on performance
-                optimization and scalable fullstack solutions.
-              </p>
-              <p className="mt-3 text-sm leading-6 text-ink-secondary">
-                Independently building Calyrn, a market research product.
+                Building a market research product that connects assets,
+                market signals, and research context across time horizons.
               </p>
             </div>
 

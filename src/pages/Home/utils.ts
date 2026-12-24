@@ -1,11 +1,3 @@
-export const xuman = {
-  company: "XumanAI",
-  role: "Fullstack Engineer",
-  period: "October 2026 – Present",
-  product: "Xuman App",
-  productUrl: "https://xuman.ai/",
-} as const;
-
 export const capabilities = [
   {
     category: "Product Engineering",
@@ -155,8 +147,26 @@ export const projects = [
     caseStudyUrl: null,
   },
   {
-    id: "recurrent",
+    id: "xuman",
     index: "04",
+    title: "XumanAI",
+    role: "Fullstack Engineer",
+    period: "October - December 2026",
+    type: "AI Product Engineering",
+    description:
+      "Worked primarily on the Xuman App, focusing on application performance optimization and scalable, maintainable fullstack solutions.",
+    contributions: [
+      "Application performance optimization",
+      "Scalable fullstack solutions",
+    ],
+    metrics: [],
+    image: "",
+    liveUrl: "https://xuman.ai/",
+    caseStudyUrl: null,
+  },
+  {
+    id: "recurrent",
+    index: "05",
     title: "Recurrent Software",
     role: "Associate Software Engineer",
     period: "2024 - 2025",
@@ -177,7 +187,7 @@ export const projects = [
   },
   {
     id: "repairable",
-    index: "05",
+    index: "06",
     title: "Repairable",
     role: "Software Developer Intern",
     period: "2023 - 2024",
